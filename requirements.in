@@ -35,7 +35,7 @@ uvloop>=0.21.0; sys_platform != 'win32'
 httptools>=0.6.4; sys_platform != 'win32'
 
 # Dependencies
-python-multipart>=0.0.22
+python-multipart>=0.0.27
 jinja2>=3.1.6
 aiofiles>=25.1.0
 
